@@ -31,28 +31,59 @@
 
 ## Businesses
 ### View
-* As a logged in or non logged in user, you should be able to view and search all the businesses that are a part of Gulp.
+* As a logged in or non logged in user, you should be able to view all the businesses that are a part of Gulp.
+     * When I'm on the `/`(HomePage) page:
+          * You will see a button on the top right that navigates you to `/businesses`
+               * This will show you a list of all the businesses that are a part of Gulp.
 
 ### Create
-* As a logged in user, on the splash page:
-      * You should see a drop down menu that allows you to see all the businesses that you own.
+* As a logged in user, you should be able to create a new business.
+     * When I'm on the `/`(HomePage) page:
+          * You will see a button that says 'Create A New Business'
+               * When you click on this button, it will navigate you to `/businesses/new`
+                    * This page will show you a form for you to create a new business.
 
 ### Edit
-* As a logged in user, you are able to access to the drop down menu that routes you to the manage business page.
-     * On the Manage Business Page, you are able view and edit all the business you own.
+* As a logged in user, you should be able to edit the businesses that you own.
+     * You will see an account button that contains a dropdown menu
+          * When you see the dropdown menu, you will see a label/button that navigates `/businesses/manage`:
+               * When you are on that page, you will be able to view all the businesses you own as well as an edit button with each business.
+               * When you click on the edit button, it will bring up a modal that allows you to edit your business.
 
 ### Delete
-*  As a logged in user on the manage business page, you are able to see a delete button which brings up a modal to delete a business that you own.
+* As a logged in user, you should be able to delete the businesses that you own.
+     * You will see an account button that contains a dropdown menu
+          * When you see the dropdown menu, you will see a label/button that navigates `/businesses/manage`:
+               * When you are on that page, you will be able to view all the businesses you own as well as a delete button with each business.
+               * When you click on the delete button, it will bring up a modal asking if you want to delete your business.
 
 ## Reviews
 ### View
-* On each business individual details, you are able to see all reviews posted by other users on your business at the bottom of the page.
+* As a logged in or non logged in user, you should be able to view all the reviews of each business.
+     * When I'm on the `/`(HomePage) page:
+          * You will see a button on the top right that navigates you to `/businesses`
+               * This will show you a list of all the businesses that are a part of Gulp.
+               * Clicking on the business will bring up the business details.
+               * If you scroll to the bottom of the page, you will see all the views and rating of the said business.
 
 ### Create
-* As a logged in user, if you are not the owner of the business, you are able to create a review for the business.
+* As a logged in, you should be able to write a review for each business.
+     * When I'm on the `/`(HomePage) page:
+          * You will see a button on the top right that navigates you to `/businesses`
+               * This will show you a list of all the businesses that are a part of Gulp.
+               * Clicking on the business will bring up the business details.
+               * If you are not the owner of the business, you will be able to leave a review by clicking on the button up top.
 
 ### Edit
-* As a logged in user, if you are the owner of the review, there should be a edit/update button which brings you to a modal that allows you to change your review.
+* As a logged in user, you should be able to edit the reviews that you wrote.
+     * You will see an account button that contains a dropdown menu
+          * When you see the dropdown menu, you will see a label/button that navigates `/reviews/manage`:
+               * When you are on that page, you will be able to view all the reviews that you wrote as well as an edit button.
+               * When you click on the edit button, it will bring up a modal that allows you to edit your review.
 
 ### Delete
-* As a logged in user, there should be a delete button for the review if you are the owner of the review.
+* As a logged in user, you should be able to delete the reviews that you wrote.
+     * You will see an account button that contains a dropdown menu
+          * When you see the dropdown menu, you will see a label/button that navigates `/reviews/manage`:
+               * When you are on that page, you will be able to view all the reviews that you wrote as well as a delete button.
+               * When you click on the delete button, it will bring up a modal asking if you want to delete your view.
