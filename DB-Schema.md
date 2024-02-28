@@ -1,3 +1,2 @@
 # GULP SCHEMA
-
-![Gulp Schema (1)](https://github.com/byeolrin/Gulp/assets/129311063/ed8f5225-fb01-4e19-8d45-087c4b80673b)
+![Gulp Schema (2)](https://github.com/byeolrin/Gulp/assets/129311063/9bbef3ad-b7f4-40a8-a9c6-6e6d549df8d3)
